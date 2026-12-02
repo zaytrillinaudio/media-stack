@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.mp4
+test-output/
+.DS_Store
